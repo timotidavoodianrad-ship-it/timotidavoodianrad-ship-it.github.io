@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Personal Webpage</title>
+  <!-- External stylesheet (all styling lives in style.css) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <img src="portrait.jpg" alt="Portrait photo of Your Name" class="portrait">
+    <h1>Your Name</h1>
+    <p class="tagline">Computer Science Student &middot; California State University, Northridge</p>
+  </header>
+
+  <nav>
+    <a href="#bio">Bio</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#interests">Career Interests</a>
+    <a href="#courses">Courses</a>
+  </nav>
+
+  <main>
+    <section id="bio">
+      <h2>About Me</h2>
+      <p>
+        Hi! I'm Your Name, a student at California State University, Northridge.
+        Write two or three sentences here about where you're from, what you study,
+        and what you enjoy doing outside of school.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>
+          <strong>B.S. in Computer Science</strong> (in progress)<br>
+          California State University, Northridge &mdash; Expected May 2028
+        </li>
+        <li>
+          <strong>Associate Degree / High School Diploma</strong><br>
+          School Name, City &mdash; Year
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Work Experience</h2>
+      <ul>
+        <li>
+          <strong>Job Title</strong> &mdash; Company Name<br>
+          <span class="dates">Month Year &ndash; Present</span>
+          <p>One or two sentences describing what you did in this role.</p>
+        </li>
+        <li>
+          <strong>Job Title</strong> &mdash; Company Name<br>
+          <span class="dates">Month Year &ndash; Month Year</span>
+          <p>One or two sentences describing what you did in this role.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="interests">
+      <h2>Career Interests</h2>
+      <ul>
+        <li>Software engineering and web development</li>
+        <li>Data science and machine learning</li>
+        <li>Cybersecurity</li>
+      </ul>
+    </section>
+
+    <section id="courses">
+      <h2>Courses This Semester</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Course Name</th>
+            <th>Section #</th>
+            <th>No. of Credits</th>
+            <th>Days of Class Meeting</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>COMP 100 &ndash; Course Title</td>
+            <td>12345</td>
+            <td>3</td>
+            <td>Mon / Wed</td>
+            <td>10:00 &ndash; 11:15 AM</td>
+          </tr>
+          <tr>
+            <td>MATH 150A &ndash; Calculus I</td>
+            <td>12346</td>
+            <td>5</td>
+            <td>Mon / Tue / Wed / Thu</td>
+            <td>8:00 &ndash; 9:15 AM</td>
+          </tr>
+          <tr>
+            <td>ENGL 113A &ndash; Approaches to University Writing</td>
+            <td>12347</td>
+            <td>3</td>
+            <td>Tue / Thu</td>
+            <td>1:00 &ndash; 2:15 PM</td>
+          </tr>
+          <tr>
+            <td>COURSE ### &ndash; Course Title</td>
+            <td>12348</td>
+            <td>3</td>
+            <td>Fri</td>
+            <td>9:00 AM &ndash; 11:45 AM</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="total">Total credits: <span id="total-credits">14</span></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name &middot; <a href="mailto:you@my.csun.edu">you@my.csun.edu</a></p>
+    <button id="theme-toggle" type="button">Toggle dark mode</button>
+  </footer>
+
+  <!-- Optional interactivity -->
+  <script src="script.js"></script>
+</body>
+</html>
